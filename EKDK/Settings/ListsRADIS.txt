@@ -1,135 +1,201 @@
 SIL
 m_Visible:1
 m_X:0
-m_Y:73
+m_Y:1193
 m_LineNumber:6
 m_Resizable:1
 m_OrderingColumn:3
 m_HeaderOnly:0
-m_Column:C/S:10:0:10021:6:2:1:TopSky plugin:TopSky plugin:TopSky plugin:0:0.0
-m_Column:FCOPN:6:0:10105:0:99:0:TopSky plugin::TopSky plugin:1:0.0
-m_Column:ETN:5:1:10016:0:0:1:TopSky plugin:::1:0.0
-m_Column: PEL:6:1:10001:68:110:1:TopSky plugin:TopSky plugin:TopSky plugin:1:0.0
-m_Column:ATYP:5:0:10028:24:0:1:TopSky plugin:TopSky plugin::1:0.0
-m_Column:W:2:0:10032:104:0:1:TopSky plugin:TopSky plugin::1:0.0
-m_Column:R:2:0:10031:0:0:1:TopSky plugin:::1:0.0
-m_Column:  CFL:6:0:10002:12:0:1:TopSky plugin:TopSky plugin::0:0.0
-m_Column:COPN:6:0:10004:45:99:1:TopSky plugin:TopSky plugin:TopSky plugin:1:0.0
-m_Column:ADES:6:0:10008:1001:7:1:TopSky plugin:TopSky plugin::1:0.0
-m_Column:ASP:4:0:10037:15:71:1:TopSky plugin:TopSky plugin:TopSky plugin:0:0.0
-m_Column:AHDG:7:0:54:14:133:1:TopSky plugin:TopSky plugin:TopSky plugin:0:0.0
-m_Column:ETA:5:1:10033:0:0:1:TopSky plugin:::0:0.0
-m_Column::2:0:65:25:0:1::::1:0.0
-m_Column:ARWY:5:0:163:19:0:1:TopSky plugin:::0:0.0
-m_Column:PROC:11:0:10012:18:0:1:TopSky plugin:::0:0.0
-m_Column:OP_TEXT:7:0:10058:11:0:0:TopSky plugin:TopSky plugin::0:0.0
-m_Column:C:2:1:10099:127:0:1:TopSky plugin:TopSky plugin::1:0.0
-END
-SEL
-m_Visible:0
-m_X:0
-m_Y:122
-m_LineNumber:6
-m_Resizable:1
-m_OrderingColumn:3
-m_HeaderOnly:0
-m_Column:C/S:10:0:10021:6:2:1:TopSky plugin:TopSky plugin:TopSky plugin:0:0.0
-m_Column:FCOPN:6:0:10105:0:99:0:TopSky plugin::TopSky plugin:1:0.0
-m_Column:ETN:5:1:10016:0:0:1:TopSky plugin:::1:0.0
-m_Column:PEL:5:1:10001:68:110:1:TopSky plugin:TopSky plugin:TopSky plugin:1:0.0
-m_Column:COPN:7:0:10004:45:99:1:TopSky plugin:TopSky plugin:TopSky plugin:1:0.0
-m_Column:No:3:1:10040:0:0:0:TopSky plugin:::0:0.0
-m_Column:ATYP:5:0:10028:24:0:0:TopSky plugin:TopSky plugin::1:0.0
-m_Column:W:2:0:10032:104:0:0:TopSky plugin:TopSky plugin::1:0.0
-m_Column:R:1:0:10031:0:0:0:TopSky plugin:::1:0.0
-m_Column:CFL:5:0:10002:12:0:1:TopSky plugin:TopSky plugin::0:0.0
-m_Column:ASP:4:0:10037:15:71:0:TopSky plugin:TopSky plugin:TopSky plugin:0:0.0
-m_Column:XFL:5:0:10003:105:110:1:TopSky plugin:TopSky plugin:TopSky plugin:1:0.0
-m_Column:COPX:7:0:10065:45:99:1:TopSky plugin:TopSky plugin:TopSky plugin:1:0.0
-m_Column: RFL:4:1:10006:59:84:1:TopSky plugin:TopSky plugin:TopSky plugin:1:0.0
-m_Column:PSSR:5:1:10086:0:138:0:TopSky plugin::TopSky plugin:1:0.0
-m_Column: ASSR:5:1:10041:62:81:1:TopSky plugin:TopSky plugin:TopSky plugin:1:0.0
-m_Column:NSSR:5:0:10107:62:81:0:TopSky plugin:TopSky plugin:TopSky plugin:0:0.0
-m_Column:ADEP:6:0:10007:0:0:1:TopSky plugin:::1:0.0
-m_Column:SID:9:0:10011:17:123:0:TopSky plugin::TopSky plugin:0:0.0
-m_Column:DRWY:5:0:10009:0:0:0:TopSky plugin:::1:0.0
-m_Column:ADES:6:0:10008:1001:7:1:TopSky plugin:TopSky plugin::1:0.0
-m_Column:TTLTTG:7:1:10118:0:0:0:TopSky plugin:::1:0.0
-m_Column: SI:5:0:10014:20:0:0:TopSky plugin:::1:0.0
-m_Column::2:0:65:25:0:1::::1:0.0
-m_Column:ETA:5:1:10033:0:0:0:TopSky plugin:::0:0.0
-m_Column:STAR:11:0:10012:18:124:1:TopSky plugin::TopSky plugin:0:0.0
-m_Column:ARWY:5:0:163:19:0:1:TopSky plugin:::0:0.0
-m_Column:OP_TEXT:7:0:10058:11:0:0:TopSky plugin:TopSky plugin::0:0.0
-m_Column:C:2:1:10099:127:0:1:TopSky plugin:TopSky plugin::1:0.0
-END
-DEP
-m_Visible:1
-m_X:0
-m_Y:1163
-m_LineNumber:4
-m_Resizable:1
-m_OrderingColumn:14
-m_HeaderOnly:0
-m_Column:CLS:8:0:10021:1001:0:1:TopSky plugin:TopSky plugin::0:0.0
+m_Column: CLS:8:0:10021:1001:0:1:TopSky plugin:TopSky plugin::0:0.0
 m_Column:SSR:5:0:10042:62:0:1:TopSky plugin:TopSky plugin::1:0.0
 m_Column:TYPE:5:0:10028:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
 m_Column:I/V:3:0:10031:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
 m_Column:FL:4:0:10062:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
-m_Column:CFL:4:0:10049:12:0:1:TopSky plugin:TopSky plugin::1:0.0
-m_Column:ADEP:5:0:10007:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
-m_Column:RWY:4:0:10050:19:0:1:TopSky plugin:::1:0.0
-m_Column:ROUTE:20:0:10019:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
-m_Column:AHDG:6:0:10060:96:0:1:TopSky plugin:TopSky plugin::1:0.0
+m_Column:ADEP:5:0:10007:169:0:1:TopSky plugin:TopSky plugin::1:0.0
+m_Column:RWY:4:0:10050:19:0:0:TopSky plugin:::1:0.0
+m_Column:ROUTE:20:1:10019:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
 m_Column:ADES:5:0:10008:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
-m_Column:EOBT:5:0:10018:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
-m_Column:ATD:5:0:10076:93:0:1:TopSky plugin:TopSky plugin::0:0.0
-m_Column:EET:5:0:10070:1001:0:1:TopSky plugin:TopSky plugin::0:0.0
-m_Column:ETA:5:0:10033:1001:0:1:TopSky plugin:TopSky plugin::0:0.0
-m_Column:ATA:5:0:10095:112:0:1:TopSky plugin:TopSky plugin::0:0.0
-m_Column:STATE:5:0:6:2015:2007:1:FlightStrips:FlightStrips:FlightStrips:1:0.0
-m_Column:OTHER INFO:20:0:1811:1001:0:1:TopSky plugin:TopSky plugin::0:0.0
-m_Column:STAND:6:0:2:1:0:1:Ground Radar plugin:Ground Radar plugin::0:0.0
+m_Column:EOBT:5:1:10018:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
+m_Column:ATD:5:1:10076:93:0:1:TopSky plugin:TopSky plugin::0:0.0
+m_Column:EET:5:1:10070:1001:0:1:TopSky plugin:TopSky plugin::0:0.0
+m_Column:ETA:5:1:10033:1001:0:1:TopSky plugin:TopSky plugin::0:0.0
+m_Column:ATA:5:1:10095:112:0:1:TopSky plugin:TopSky plugin::0:0.0
+m_Column:STATE:6:1:6:2015:2007:1:FlightStrips:FlightStrips:FlightStrips:1:0.0
+m_Column:OTHER INFO:20:1:1811:1001:0:1:TopSky plugin:TopSky plugin::0:0.0
+m_Column:STAND:6:1:2:1:0:1:Ground Radar plugin:Ground Radar plugin::0:0.0
+m_Column:MANUAL REMARKS:20:0:10058:11:0:1:TopSky plugin:TopSky plugin::0:0.0
+END
+SEL
+m_Visible:1
+m_X:0
+m_Y:1227
+m_LineNumber:6
+m_Resizable:1
+m_OrderingColumn:3
+m_HeaderOnly:0
+m_Column: CLS:8:0:10021:1001:0:1:TopSky plugin:TopSky plugin::0:0.0
+m_Column:SSR:5:0:10042:62:0:1:TopSky plugin:TopSky plugin::1:0.0
+m_Column:TYPE:5:0:10028:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
+m_Column:I/V:3:0:10031:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
+m_Column:FL:4:0:10062:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
+m_Column:ADEP:5:0:10007:169:0:1:TopSky plugin:TopSky plugin::1:0.0
+m_Column:RWY:4:0:10050:19:0:0:TopSky plugin:::1:0.0
+m_Column:ROUTE:20:1:10019:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
+m_Column:ADES:5:0:10008:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
+m_Column:EOBT:5:1:10018:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
+m_Column:ATD:5:1:10076:93:0:1:TopSky plugin:TopSky plugin::0:0.0
+m_Column:EET:5:1:10070:1001:0:1:TopSky plugin:TopSky plugin::0:0.0
+m_Column:ETA:5:1:10033:1001:0:1:TopSky plugin:TopSky plugin::0:0.0
+m_Column:ATA:5:1:10095:112:0:1:TopSky plugin:TopSky plugin::0:0.0
+m_Column:STATE:6:1:6:2015:2007:1:FlightStrips:FlightStrips:FlightStrips:1:0.0
+m_Column:OTHER INFO:20:1:1811:1001:0:1:TopSky plugin:TopSky plugin::0:0.0
+m_Column:STAND:6:1:2:1:0:1:Ground Radar plugin:Ground Radar plugin::0:0.0
+m_Column:MANUAL REMARKS:20:0:10058:11:0:1:TopSky plugin:TopSky plugin::0:0.0
+END
+DEP
+m_Visible:1
+m_X:0
+m_Y:1261
+m_LineNumber:15
+m_Resizable:1
+m_OrderingColumn:14
+m_HeaderOnly:0
+m_Column: CLS:8:0:10021:1001:0:1:TopSky plugin:TopSky plugin::0:0.0
+m_Column:SSR:5:0:10042:62:0:1:TopSky plugin:TopSky plugin::1:0.0
+m_Column:TYPE:5:0:10028:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
+m_Column:I/V:3:0:10031:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
+m_Column:FL:4:0:10062:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
+m_Column:ADEP:5:0:10007:169:0:1:TopSky plugin:TopSky plugin::1:0.0
+m_Column:RWY:4:0:10050:19:0:0:TopSky plugin:::1:0.0
+m_Column:ROUTE:20:1:10019:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
+m_Column:ADES:5:0:10008:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
+m_Column:EOBT:5:1:10018:1001:0:1:TopSky plugin:TopSky plugin::1:0.0
+m_Column:ATD:5:1:10076:93:0:1:TopSky plugin:TopSky plugin::0:0.0
+m_Column:EET:5:1:10070:1001:0:1:TopSky plugin:TopSky plugin::0:0.0
+m_Column:ETA:5:1:10033:1001:0:1:TopSky plugin:TopSky plugin::0:0.0
+m_Column:ATA:5:1:10095:112:0:1:TopSky plugin:TopSky plugin::0:0.0
+m_Column:STATE:6:1:6:2015:2007:1:FlightStrips:FlightStrips:FlightStrips:1:0.0
+m_Column:OTHER INFO:20:1:1811:1001:0:1:TopSky plugin:TopSky plugin::0:0.0
+m_Column:STAND:6:1:2:1:0:1:Ground Radar plugin:Ground Radar plugin::0:0.0
 m_Column:MANUAL REMARKS:20:0:10058:11:0:1:TopSky plugin:TopSky plugin::0:0.0
 END
 ARR
 m_Visible:0
-m_X:58
-m_Y:161
+m_X:1339
+m_Y:242
 m_LineNumber:6
-m_Resizable:0
+m_Resizable:1
 m_OrderingColumn:1
 m_HeaderOnly:0
-m_Column:C/S:9:0:22:0:0:1:TopSky plugin:::0:0.0
-m_Column:OP-TEXT2:8:0:19:29:0:1::::1:0.0
+m_Column:Sort:15:0:10801:0:0:0:TopSky plugin:::0:0.0
+m_Column:C/S:10:0:22:0:0:1:TopSky plugin:::0:0.0
+m_Column:ARWY:5:0:163:19:0:1:TopSky plugin:::0:0.0
+m_Column:GATE:5:0:2:1:0:1:Ground Radar plugin:Ground Radar plugin::0:0.0
+m_Column:TEXT2:10:0:10059:2:0:1:TopSky plugin:TopSky plugin::1:0.0
 END
 FP
 m_Visible:0
 m_X:1393
-m_Y:296
-m_LineNumber:20
-m_Resizable:0
+m_Y:299
+m_LineNumber:6
+m_Resizable:1
 m_OrderingColumn:1
 m_HeaderOnly:0
-m_Column:C/S:9:0:10021:6:0:1:TopSky plugin:TopSky plugin::0:0.0
-m_Column:R:2:0:10031:0:0:0:TopSky plugin:::1:0.0
-m_Column:ETO:5:0:10034:35:0:0:TopSky plugin:::1:0.0
-m_Column:PEL:4:0:10001:44:39:0:TopSky plugin:TopSky plugin:TopSky plugin:1:0.0
-m_Column:ADEP:5:0:10007:1:0:1:TopSky plugin:::1:0.0
+m_Column: C/S:10:0:10021:6:0:1:TopSky plugin:TopSky plugin::0:0.0
+m_Column:ADEP:5:0:10007:39:0:1:TopSky plugin:TopSky plugin::1:0.0
 m_Column:ADES:5:0:10008:1001:7:1:TopSky plugin:TopSky plugin::1:0.0
-m_Column:STS:5:0:82:34:0:1::::1:0.0
+m_Column:ASSR:5:1:10041:62:0:1:TopSky plugin:TopSky plugin::1:0.0
+m_Column: SI:5:0:10014:20:41:1:TopSky plugin:::1:0.0
+m_Column:STS:4:1:3:13:0:0:Ground Radar plugin:Ground Radar plugin::1:0.0
+m_Column:STATE:8:0:82:34:0:0::::1:0.0
+END
+PILOTING
+m_Visible:0
+m_X:960
+m_Y:500
+m_LineNumber:20
+m_Resizable:1
+m_OrderingColumn:1
+m_HeaderOnly:0
+m_Column:*:4:0:90:41:0:1::::1:0.0
+m_Column:C/S:12:0:9:0:0:1::::0:0.0
+m_Column:SPD:5:0:94:12:0:1::::1:0.0
+m_Column:ALT:10:0:95:11:0:1::::1:0.0
+m_Column:HDG:10:0:96:14:0:1::::1:0.0
+m_Column:WP:6:0:91:42:0:1::::1:0.0
+m_Column:TO:4:0:100:37:0:1::::1:0.0
+m_Column:LAND:7:0:101:38:0:1::::1:0.0
+m_Column:TX:6:0:102:39:0:1::::1:0.0
+m_Column:TXB:6:0:103:40:0:1::::1:0.0
+m_Column:HOLD:5:0:104:43:0:1::::1:0.0
 END
 CONFLICT
 m_Visible:0
-m_X:0
-m_Y:600
-m_LineNumber:6
-m_Resizable:0
+m_X:795
+m_Y:506
+m_LineNumber:0
+m_Resizable:1
 m_OrderingColumn:1
 m_HeaderOnly:0
-m_Column:TYPE:6:1:88:0:0:1::::1:0.0
-m_Column:C/S:7:0:9:0:0:1::::0:0.0
-m_Column:C/S:7:0:85:0:0:1::::0:0.0
-m_Column:START:6:1:86:0:0:1::::1:0.0
-m_Column:END:6:1:87:0:0:1::::1:0.0
+m_Column:NOT IN USE:15:1:0:65:25:1:1:::0:1.0
+END
+ORIGPLANE
+m_Visible:0
+m_X:70
+m_Y:100
+m_LineNumber:0
+m_Resizable:1
+m_OrderingColumn:1
+m_HeaderOnly:0
+m_Column:NOT IN USE:15:1:0:65:25:1:1:::0:1.0
+END
+STUP
+m_Visible:0
+m_X:80
+m_Y:100
+m_LineNumber:0
+m_Resizable:1
+m_OrderingColumn:1
+m_HeaderOnly:0
+m_Column:NOT IN USE:15:1:0:65:25:1:1:::0:1.0
+END
+TAXIOUT
+m_Visible:0
+m_X:90
+m_Y:100
+m_LineNumber:0
+m_Resizable:1
+m_OrderingColumn:1
+m_HeaderOnly:0
+m_Column:NOT IN USE:15:1:0:65:25:1:1:::0:1.0
+END
+TAKEOFF
+m_Visible:0
+m_X:100
+m_Y:100
+m_LineNumber:0
+m_Resizable:1
+m_OrderingColumn:1
+m_HeaderOnly:0
+m_Column:NOT IN USE:15:1:0:65:25:1:1:::0:1.0
+END
+ADCS
+m_Visible:0
+m_X:202
+m_Y:101
+m_LineNumber:0
+m_Resizable:1
+m_OrderingColumn:1
+m_HeaderOnly:0
+m_Column:NOT IN USE:15:1:0:65:25:1:1:::0:1.0
+END
+TAXIIN
+m_Visible:0
+m_X:120
+m_Y:100
+m_LineNumber:0
+m_Resizable:1
+m_OrderingColumn:1
+m_HeaderOnly:0
+m_Column:NOT IN USE:15:1:0:65:25:1:1:::0:1.0
 END
