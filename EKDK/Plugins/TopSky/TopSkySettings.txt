@@ -72,13 +72,13 @@ System_GUI_Scale_Windows=1.1
 System_TrueColorMode=1
 System_MagModel_Year=2024
 
-Window_UpperWinds=3,360,420
-Window_ASM=1,180,400,600,250
-Window_ASM=-2,180,400,600,250
+Window_UpperWinds=3,60,400
+Window_ASM=-3,180,400,600,250
 Window_View=3,0,400
 Window_Zoom=1,720,0
 Window_Zoom=2,0,900
 Window_FastConfig=-3,0,850
+Window_CPDLC_Setting=-3,80,400
 
 Window_DCL_SetCFL=1
 Window_DCL_SetASSR=1
@@ -145,6 +145,7 @@ Setup_Informed=*:TIDVU:EKCH:2
 Setup_LoadView=ACC E
 List_ETWR_ADEP=EKOD
 
+
 Setup_Informed=*:*:EKRK:3
 Setup_Informed=*:TUDLO,KOR,MONAK,NEKSO:EKCH:3
 
@@ -157,15 +158,18 @@ Setup_Informed=*:*:EKAH:3
 Setup_Informed=*:*:EKRK:3
 Setup_Informed=*:TESPI,TNO,TUDLO,KOR,MONAK,NEKSO:EKCH:3
 
+
 {D}
 Setup_Informed=*:TNO:EKCH:2
 List_TfcMgmt2_ADES=EKBI
 Setup_LoadView=ACC E
 
+
 Setup_Informed=*:*:EKBI:3
 Setup_Informed=*:*:EKAH:3
 Setup_Informed=*:*:EKRK:3
 Setup_Informed=*:TESPI,TNO,TUDLO,KOR,MONAK,NEKSO:EKCH:3
+
 
 {E}
 Setup_Informed=*:KOR:EKCH:2
@@ -177,11 +181,13 @@ Setup_Informed=*:*:EKAH:3
 Setup_Informed=*:*:EKRK:3
 Setup_Informed=*:TESPI,TNO,TUDLO,KOR:EKCH:3
 
+
 {A}
 Setup_LoadView=ACC E
 
 Setup_Informed=*:*:EKRK:3
 Setup_Informed=*:TUDLO,KOR,MONAK,NEKSO:EKCH:3
+
 
 {C}
 Setup_LoadView=ACC E
@@ -239,6 +245,7 @@ Setup_Informed=*:*:EKKA:3
 Setup_Informed=*:*:EKAH:3
 Setup_Informed=*:*:EKBI:3
 
+
 {UV}
 Setup_LoadView=ACC W
 List_TfcMgmt1_Via=TNO
@@ -248,6 +255,7 @@ Setup_Informed=*:*:EKYT:3
 Setup_Informed=*:*:EKKA:3
 Setup_Informed=*:*:EKAH:3
 Setup_Informed=*:*:EKBI:3
+
 
 {UN}
 Setup_LoadView=ACC
@@ -261,12 +269,13 @@ Setup_Informed=*:*:EKAH:3
 Setup_Informed=*:*:EKRK:3
 Setup_Informed=*:TESPI,TNO,TUDLO,KOR,MONAK,NEKSO:EKCH:3
 
+
 [_FMP]
 List_Holding_States=ABC
 System_Filters_Alt_Allow=43500
 
 Setup_LoadView=FMP
-Setup_LoadMap=ACC\FMP
+Setup_LoadMap=ACC\*FMP
 
 Rings_CenterPos=EKCH
 Rings_Highlight=1
@@ -293,6 +302,7 @@ List_TfcMgmt1_Via=EKCH
 FAST_Min_State=0
 List_ETWR_ADEP=EK
 Track_PredictionLine=0
+
 
 //---Unit Settings EKCH
 
@@ -323,6 +333,7 @@ Setup_Informed=*:ABEGI,ERPUK,FEDJO,HOFFO:EKCH:2
 Window_CPDLC_Setting=1,80,400
 Window_CPDLC_Current=1,800,1350
 
+
 {W}
 Setup_Informed=EKCH:*:*:1
 Setup_Informed=*:ABEGI,ERPUK,FEDJO,HOFFO:EKCH:3
@@ -330,6 +341,7 @@ Setup_Informed=*:ADOVI,DOPEM,AGTIC,COPHO:EKCH:2
 
 Window_CPDLC_Setting=1,80,400
 Window_CPDLC_Current=1,800,1350
+
 
 {P}
 Setup_Informed=EKCH:*:*:1
@@ -339,6 +351,7 @@ Track_PredictionLine=1
 MTCD_Sep_Lat=2.5
 Label_WTC_Highlight_WTC=HJ?
 System_Filters_Alt_Allow=19500
+
 
 {PLN}
 Setup_Informed=EKCH:*:*:1
@@ -350,6 +363,7 @@ Track_PredictionLine=1
 MTCD_Sep_Lat=2.5
 Label_WTC_Highlight_WTC=HJ?
 
+
 [_DEP]
 Setup_Informed=EKCH:*:*:3
 Setup_Informed=*:*:EKCH:2
@@ -359,6 +373,7 @@ FAST_Min_State=2
 
 Window_CPDLC_Setting=1,80,400
 Window_CPDLC_Current=1,800,1350
+
 
 //---Unit Settings EKBI
 
@@ -387,6 +402,7 @@ System_Filters_Alt_Allow=21500
 Color_Rwy_App_Line_Not_Inuse=210,210,210
 Color_Rwy_App_Line_Inuse=210,210,210
 RwyAppLines_Auto=1
+
 
 //---Unit Settings EKRK
 
