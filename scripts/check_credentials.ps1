@@ -17,7 +17,7 @@ foreach ($extension in ".conf", ".md", ".prf", ".txt") {
 }
 
 $script:RecordPattern = [regex]::new(
-    '^[ \t]*(?<identifier>\S+)[ \t]+(?<field>username|user|password|passwd|certificate)[ \t]+(?<value>\S+)[ \t]*$',
+    '^[ \t]*(?<identifier>\S+)[ \t]+(?<field>password|passwd)[ \t]+(?<value>\S+)[ \t]*$',
     [System.Text.RegularExpressions.RegexOptions]::IgnoreCase -bor
         [System.Text.RegularExpressions.RegexOptions]::CultureInvariant
 )
