@@ -7382,7 +7382,7 @@ TEXT:EKYT:EKYT:*:12
 ; ============================================================
 
 MAP:TMA BASE EKCH-EKRK
-FOLDER:TMA
+FOLDER:TMA BASE
 GLOBAL
 
 LAYER:10
@@ -7426,7 +7426,7 @@ TEXT:552744N0113804E:25:-10:-18
 ; ============================================================
 
 MAP:TMA BASE EKBI
-FOLDER:TMA
+FOLDER:TMA BASE
 GLOBAL
 
 LAYER:10
@@ -7446,7 +7446,7 @@ TEXT:554714N0091000E:15:0:0
 ; ============================================================
 
 MAP:TMA BASE EKYT
-FOLDER:TMA
+FOLDER:TMA BASE
 GLOBAL
 
 LAYER:10
@@ -7463,7 +7463,7 @@ TEXT:571321N0101222E:15:0:0
 ; ============================================================
 
 MAP:TMA BASE EKSP
-FOLDER:TMA
+FOLDER:TMA BASE
 GLOBAL
 
 LAYER:10
@@ -7480,7 +7480,7 @@ TEXT:552150N0090847E:15:0:0
 ; ============================================================
 
 MAP:TMA BASE EKAH
-FOLDER:TMA
+FOLDER:TMA BASE
 GLOBAL
 
 LAYER:10
@@ -7497,7 +7497,7 @@ TEXT:562025N0110213E:15:0:0
 ; ============================================================
 
 MAP:TMA BASE EKKA
-FOLDER:TMA
+FOLDER:TMA BASE
 GLOBAL
 
 LAYER:10

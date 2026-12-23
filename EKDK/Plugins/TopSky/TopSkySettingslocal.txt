@@ -18,7 +18,7 @@ Shortcut_Map_Xfr_Key=6,0x41 ; A
 Shortcut_Map_Target=6,ATC HELP\SECTOR LVL APP
 
 Shortcut_Map_Xfr_Key=7,0x54 ; T
-Shortcut_Map_Target=7,ATC HELP\TMA BASE
+Shortcut_Map_Target=7,TMA BASE
 
 Shortcut_Map_Xfr_Key=8,0x46 ; F
 Shortcut_Map_Target=8,ATC HELP\SECTOR FREQ
