@@ -7242,3 +7242,138 @@ TEXT:EKKA:EKKA:*:12
 
 SYMBOL:Point:EKYT
 TEXT:EKYT:EKYT:*:12
+
+; ============================================================
+;                     DENMARK TMA ALTITUDES
+; ============================================================
+
+
+; ============================================================
+; EKCH / EKRK — COPENHAGEN / ROSKILDE
+; ============================================================
+
+MAP:TMA BASE EKCH-EKRK
+FOLDER:TMA
+GLOBAL
+
+LAYER:10
+COLOR:Active_Text_Map
+FONTSIZE:=:10
+TEXTALIGN:CC
+
+
+; --- SINGLE ALTITUDES ---
+
+TEXT:554759N0123921E:15:10:5
+TEXT:551824N0123514E:25:0:0
+TEXT:555325N0125235E:25:0:5
+TEXT:553600N0111311E:35:4:0
+
+
+; --- 35 / 15 ---
+
+TEXT:553359N0115736E:35:10:-5
+TEXT:553359N0115736E:---:10:5
+TEXT:553359N0115736E:15:10:17
+
+
+; --- 45 / 15 ---
+
+TEXT:560111N0121559E:45:0:-10
+TEXT:560111N0121559E:---:0:0
+TEXT:560111N0121559E:15:0:12
+
+
+; --- 55 / 25 ---
+
+TEXT:552744N0113804E:55:-10:-40
+TEXT:552744N0113804E:---:-10:-30
+TEXT:552744N0113804E:25:-10:-18
+
+
+
+; ============================================================
+; EKBI — BILLUND
+; ============================================================
+
+MAP:TMA BASE EKBI
+FOLDER:TMA
+GLOBAL
+
+LAYER:10
+COLOR:Active_Text_Map
+FONTSIZE:=:10
+TEXTALIGN:CC
+
+TEXT:560121N0091000E:75:0:0
+TEXT:555644N0091000E:45:0:0
+TEXT:555211N0091000E:25:0:0
+TEXT:554714N0091000E:15:0:0
+
+
+
+; ============================================================
+; EKYT — AALBORG
+; ============================================================
+
+MAP:TMA BASE EKYT
+FOLDER:TMA
+GLOBAL
+
+LAYER:10
+COLOR:Active_Text_Map
+FONTSIZE:=:10
+TEXTALIGN:CC
+
+TEXT:571321N0101222E:15:0:0
+
+
+
+; ============================================================
+; EKSP — SKRYDSTRUP
+; ============================================================
+
+MAP:TMA BASE EKSP
+FOLDER:TMA
+GLOBAL
+
+LAYER:10
+COLOR:Active_Text_Map
+FONTSIZE:=:10
+TEXTALIGN:CC
+
+TEXT:552150N0090847E:15:0:0
+
+
+
+; ============================================================
+; EKAH — AARHUS
+; ============================================================
+
+MAP:TMA BASE EKAH
+FOLDER:TMA
+GLOBAL
+
+LAYER:10
+COLOR:Active_Text_Map
+FONTSIZE:=:10
+TEXTALIGN:CC
+
+TEXT:562025N0110213E:15:0:0
+
+
+
+; ============================================================
+; EKKA — KARUP
+; ============================================================
+
+MAP:TMA BASE EKKA
+FOLDER:TMA
+GLOBAL
+
+LAYER:10
+COLOR:Active_Text_Map
+FONTSIZE:=:10
+TEXTALIGN:CC
+
+TEXT:562438N0085131E:15:0:0
