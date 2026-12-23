@@ -1,7 +1,7 @@
 SIL
 m_Visible:0
 m_X:0
-m_Y:75
+m_Y:70
 m_LineNumber:20
 m_Resizable:1
 m_OrderingColumn:0
@@ -11,7 +11,7 @@ END
 SEL
 m_Visible:0
 m_X:0
-m_Y:107
+m_Y:90
 m_LineNumber:20
 m_Resizable:1
 m_OrderingColumn:0
@@ -21,7 +21,7 @@ END
 DEP
 m_Visible:0
 m_X:0
-m_Y:1233
+m_Y:1235
 m_LineNumber:6
 m_Resizable:1
 m_OrderingColumn:1
@@ -134,14 +134,14 @@ m_HeaderOnly:0
 m_Column:NOT IN USE:15:1:0:65:25:1:1:::0:1.0
 END
 STUP
-m_Visible:0
-m_X:80
-m_Y:100
+m_Visible:1
+m_X:0
+m_Y:50
 m_LineNumber:0
 m_Resizable:1
 m_OrderingColumn:1
 m_HeaderOnly:0
-m_Column:NOT IN USE:15:1:0:65:25:1:1:::0:1.0
+m_Column:USE FLIGHTSTRIPS FOR ALL LIST FUCTIONS:45:1:0:65:25:1:1:::0:1.0
 END
 TAXIOUT
 m_Visible:0

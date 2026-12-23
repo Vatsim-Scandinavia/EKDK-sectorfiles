@@ -133,7 +133,7 @@ Setup_LoadView=ACC
 Setup_LoadMap=WPT / AWY\ACC WPT
 
 List_Holding_States=23457BC
-List_ETWR_ADEP=EKAH,EKSB,EKEB,EKYT,EKKA,EKSP,EKRN
+List_ETWR_ADEP=EKAH,EKSB,EKEB,EKSP,EKOD
 FAST_Min_State=2
 
 System_Filters_Alt_Allow=28500
@@ -143,6 +143,7 @@ Track_PredictionLine=2
 {B}
 Setup_Informed=*:TIDVU:EKCH:2
 Setup_LoadView=ACC E
+List_ETWR_ADEP=EKOD
 
 Setup_Informed=*:*:EKRK:3
 Setup_Informed=*:TUDLO,KOR,MONAK,NEKSO:EKCH:3
@@ -210,6 +211,7 @@ Setup_Informed=*:TESPI,TNO,TUDLO,KOR,MONAK,NEKSO:EKCH:3
 Setup_LoadView=ACC W
 List_TfcMgmt1_Via=TNO
 List_TfcMgmt2_ADES=EKYT
+List_ETWR_ADEP=EKAH,EKEB
 
 Setup_Informed=*:*:EKYT:3
 Setup_Informed=*:*:EKKA:3
@@ -220,6 +222,7 @@ Setup_Informed=*:*:EKBI:3
 Setup_LoadView=ACC W
 List_TfcMgmt1_Via=TNO
 List_TfcMgmt2_ADES=EKBI
+List_ETWR_ADEP=EKSB,EKEB,EKSP
 
 Setup_Informed=*:*:EKYT:3
 Setup_Informed=*:*:EKKA:3
@@ -229,6 +232,7 @@ Setup_Informed=*:*:EKBI:3
 Setup_LoadView=ACC W
 List_TfcMgmt1_Via=TNO
 List_TfcMgmt2_ADES=EKYT
+List_ETWR_ADEP=EKAH,EKEB
 
 Setup_Informed=*:*:EKYT:3
 Setup_Informed=*:*:EKKA:3
