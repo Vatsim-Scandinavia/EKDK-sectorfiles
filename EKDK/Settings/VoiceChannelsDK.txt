@@ -55,7 +55,7 @@ AG:EKYT Aalborg TWR:118.305
 AG:SP/ Mentor EKBI:130.980
 AG:SP/ Mentor EKCH:130.985
 AG:SP/ Mentor EKDK:130.990
-AG:X/ Copenhagen FIC - F | Denmark:129.475
-AG:X/ Copenhagen FIC - Y | "COIF":124.000
+AG:X/ Copenhagen FIC - F | VFR:129.475
+AG:X/ Copenhagen FIC - Y | COIF:124.000
 AG:X/ Denmil Information:129.875
 END
